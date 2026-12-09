@@ -4,7 +4,7 @@ A voice-first Hindi/Hinglish agent for governance grievances. Built for **Code R
 
 A citizen speaks or types a grievance. The agent classifies it by department, location and urgency, checks for duplicates, drafts the filing in plain Hindi, and files it only after the citizen explicitly approves — then follows it with a tracking ID till closure.
 
-**Team ByteCrew** — Preet Kasana, Priyansh Singh · Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad
+**Team ByteCrew** 
 
 ## What is in this repo
 
